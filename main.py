@@ -1,0 +1,18 @@
+"""Write one excuse for a stale 2024 TODO to /output/entry.txt."""
+
+import os
+
+LINE = (
+    "I was waiting for a smarter model to fix it; three generations "
+    "later, we all agree that 2024 TODO is load-bearing."
+)
+
+
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
